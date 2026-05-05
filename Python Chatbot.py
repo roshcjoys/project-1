@@ -1,6 +1,5 @@
 p=input("enter your name:") 
-
- print("glad to meet you,",p)
+print("glad to meet you,",p)
 
 j=input("how are you feeling on this fine day (great/terrile)?")
 
